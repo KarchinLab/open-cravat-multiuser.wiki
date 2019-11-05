@@ -5,5 +5,4 @@ November 8, 2019
 * Log-in/log-out page
 * Web server usage statistics for admin
 * Multiple user account management
-* Allows OpenCRAVAT web store to only the admin user.
 * Multiple tabs and browsers can be used for the same account through sessions.
